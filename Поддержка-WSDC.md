@@ -28,4 +28,4 @@ _Ссылки_
 [1] http://www.esu.org/wp-content/uploads/2019/01/Introduction-to-World-Schools-format-guide.pdf
 [2] https://www.tabroom.com/index/index.mhtml
 [3] https://www.speechwire.com/
-[4] http://docs.tabroom.com/Main_Page TBD реверснуть интересный функционал отсюда, например интеграцию с hangouts
+[4] http://docs.tabroom.com/Main_Page
